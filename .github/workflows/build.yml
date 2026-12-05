@@ -1,0 +1,38 @@
+name: Gerar APK do Escudo
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Extrair o projeto (se foi enviado em zip)
+        run: |
+          if [ -f Escudo-projeto.zip ]; then
+            unzip -o Escudo-projeto.zip -d projeto
+          else
+            mkdir -p projeto && cp -r app build.gradle.kts settings.gradle.kts gradle.properties projeto/
+          fi
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+
+      - name: Gerar APK
+        working-directory: projeto
+        run: gradle assembleDebug --no-daemon --stacktrace
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Escudo-apk
+          path: projeto/app/build/outputs/apk/debug/app-debug.apk
