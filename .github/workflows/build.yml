@@ -13,8 +13,10 @@ jobs:
 
       - name: Extrair o projeto (se foi enviado em zip)
         run: |
-          if [ -f Escudo-projeto.zip ]; then
-            unzip -o Escudo-projeto.zip -d projeto
+          ZIP=$(ls Escudo*.zip 2>/dev/null | sort -V | tail -n 1)
+          if [ -n "$ZIP" ]; then
+            echo "Usando $ZIP"
+            unzip -o "$ZIP" -d projeto
           else
             mkdir -p projeto && cp -r app build.gradle.kts settings.gradle.kts gradle.properties projeto/
           fi
