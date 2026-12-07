@@ -5,6 +5,9 @@ on:
   push:
     branches: [main, master]
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -38,3 +41,16 @@ jobs:
         with:
           name: Escudo-apk
           path: projeto/app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Guardar o APK no ramo "apk"
+        run: |
+          cp projeto/app/build/outputs/apk/debug/app-debug.apk /tmp/Escudo.apk
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout --orphan apk-temp
+          git rm -rfq . || true
+          rm -rf projeto
+          cp /tmp/Escudo.apk Escudo.apk
+          git add Escudo.apk
+          git commit -qm "APK gerado"
+          git push -f origin apk-temp:apk
