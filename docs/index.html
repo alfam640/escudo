@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escudo · Política de Privacidade</title>
+<style>
+  :root { --verde:#1D9E75; --verde-escuro:#0F6E56; --texto:#1f2421; --suave:#5b6460; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--texto); background:#f6f8f7; line-height:1.65; }
+  header { background: linear-gradient(160deg, var(--verde-escuro), var(--verde)); color:#fff; padding:40px 20px 56px; text-align:center; }
+  header svg { width:72px; height:72px; }
+  header h1 { margin:12px 0 4px; font-size:28px; font-weight:600; }
+  header p { margin:0; opacity:.9; }
+  main { max-width:760px; margin:-28px auto 40px; background:#fff; border-radius:18px; padding:28px 24px; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+  h2 { font-size:19px; margin:28px 0 8px; color:var(--verde-escuro); }
+  h2:first-of-type { margin-top:4px; }
+  ul { padding-left:22px; }
+  li { margin:4px 0; }
+  .resumo { background:#e8f6f0; border-radius:12px; padding:14px 16px; }
+  .data { color:var(--suave); font-size:14px; }
+  footer { text-align:center; color:var(--suave); font-size:13px; padding-bottom:32px; }
+  a { color:var(--verde-escuro); }
+</style>
+</head>
+<body>
+<header>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12,1L3,5v6c0,5.55 3.84,10.74 9,12c5.16,-1.26 9,-6.45 9,-12V5L12,1z"/><path fill="#1D9E75" d="M10,17l-4,-4l1.41,-1.41L10,14.17l6.59,-6.59L18,9l-8,8z"/></svg>
+  <h1>Escudo</h1>
+  <p>Política de Privacidade</p>
+</header>
+<main>
+  <p class="data">Última atualização: 7 de dezembro de 2026</p>
+
+  <div class="resumo">
+    <strong>Resumo:</strong> o Escudo não tem conta, não tem servidor próprio e não coleta, vende nem compartilha seus dados pessoais. Tudo o que ele guarda fica só no seu celular.
+  </div>
+
+  <h2>1. O que é o Escudo</h2>
+  <p>O Escudo é um app para quem quer se proteger de conteúdo adulto (+18) no próprio celular. Ele ativa um filtro de DNS, bloqueia apps de live, chat com estranhos e relacionamento, e ajuda a pessoa a acompanhar os dias firmes, com medalhas, mensagem do dia e um botão de ajuda (SOS).</p>
+
+  <h2>2. Dados que ficam só no seu celular</h2>
+  <p>Para funcionar, o Escudo guarda no armazenamento interno do aparelho, sem enviar para ninguém:</p>
+  <ul>
+    <li>o nome ou apelido que você escolher para a saudação;</li>
+    <li>a sua senha, guardada de forma protegida (só o resumo criptográfico, nunca a senha em si);</li>
+    <li>a data de início, os dias firmes, as medalhas e a contagem de bloqueios;</li>
+    <li>as categorias de bloqueio ligadas e o prazo do "Esqueci a senha";</li>
+    <li>o resultado da conferência de apps (quais apps instalados são de live ou relacionamento).</li>
+  </ul>
+  <p>Se você desinstalar o Escudo ou limpar os dados dele, essas informações são apagadas. O Escudo não faz backup na nuvem.</p>
+
+  <h2>3. Conexões com a internet</h2>
+  <p>O Escudo não tem servidor próprio. Ele só se conecta a serviços de terceiros nestes casos:</p>
+  <ul>
+    <li><strong>Filtro de DNS:</strong> o Escudo configura o DNS privado do Android com um provedor de filtro (CleanBrowsing ou AdGuard DNS Família, à sua escolha). A partir daí, o próprio Android envia os endereços dos sites que você acessa para esse provedor, que bloqueia os sites adultos. Esse tratamento segue a política de privacidade do provedor escolhido.</li>
+    <li><strong>Conferência de apps:</strong> para saber se um app instalado é de live ou relacionamento, o Escudo abre a página pública desse app na Google Play Store. Só o identificador do app (por exemplo, <em>com.exemplo.app</em>) é enviado ao Google, como acontece quando qualquer pessoa abre essa página.</li>
+    <li><strong>Hora da internet:</strong> para o prazo do "Esqueci a senha" não ser burlado mudando o relógio do celular, o Escudo consulta a hora num endereço público do Google. Nenhum dado seu é enviado.</li>
+    <li><strong>Botão SOS:</strong> ao tocar nele, o Escudo abre um vídeo de apoio no YouTube.</li>
+  </ul>
+
+  <h2>4. Permissões e para que servem</h2>
+  <ul>
+    <li><strong>Ver todos os apps instalados:</strong> para identificar e bloquear apps de live, chat com estranhos, relacionamento e apps que furam o filtro.</li>
+    <li><strong>Acesso ao uso:</strong> para saber qual app está aberto na tela e mostrar o bloqueio na hora. O Escudo não lê o conteúdo dos apps nem o que aparece na tela.</li>
+    <li><strong>Sobrepor outros apps:</strong> para mostrar os avisos de bloqueio por cima do app bloqueado.</li>
+    <li><strong>Administrador do dispositivo:</strong> só a política de bloquear a tela, usada para dificultar que o Escudo seja desativado num momento de impulso.</li>
+    <li><strong>Pedir desinstalação de apps:</strong> para oferecer o botão "Desinstalar" quando um app bloqueado é encontrado. A desinstalação sempre precisa da sua confirmação.</li>
+    <li><strong>Notificações:</strong> para a mensagem de incentivo do dia e para a notificação discreta que mantém a proteção ligada.</li>
+    <li><strong>Iniciar com o celular e serviço em primeiro plano:</strong> para a proteção continuar ligada depois que o celular reinicia.</li>
+    <li><strong>Internet e estado da rede:</strong> para os usos descritos na seção 3 e para avisar quando uma VPN está ligada.</li>
+  </ul>
+
+  <h2>5. Compartilhamento e venda de dados</h2>
+  <p>O Escudo não vende, não aluga e não compartilha dados pessoais com ninguém. Não tem anúncios, não usa ferramentas de análise e não rastreia você.</p>
+
+  <h2>6. Crianças</h2>
+  <p>O Escudo é feito para adultos que querem se proteger de conteúdo adulto. Ele não coleta dados de ninguém, inclusive de menores de idade.</p>
+
+  <h2>7. Seus direitos (LGPD)</h2>
+  <p>Como os dados ficam só no seu aparelho, você tem controle total sobre eles: pode apagá-los a qualquer momento limpando os dados do app ou desinstalando o Escudo. Se tiver qualquer dúvida sobre privacidade, fale com o desenvolvedor pelo contato abaixo.</p>
+
+  <h2>8. Mudanças nesta política</h2>
+  <p>Se esta política mudar, a nova versão será publicada nesta página, com a data de atualização no topo.</p>
+
+  <h2>9. Contato</h2>
+  <p>Desenvolvedor: André<br>
+  Dúvidas ou pedidos: <a href="https://github.com/alfam640/escudo/issues">github.com/alfam640/escudo/issues</a></p>
+</main>
+<footer>Escudo · feito para quem quer ficar firme</footer>
+</body>
+</html>
