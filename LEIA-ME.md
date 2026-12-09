@@ -2,7 +2,7 @@
 
 O **Escudo** é um app Android que ajuda você a ficar longe de conteúdo +18 no celular. Ele foi feito pra ser difícil de burlar nos momentos de impulso, e tudo o que ele guarda fica só no seu celular.
 
-Versão deste guia: **4.6**
+Versão deste guia: **5.1**
 
 ---
 
@@ -40,7 +40,7 @@ Quando um app bloqueado é aberto, a tela **"App bloqueado"** cobre tudo na hora
 ### Protege a si mesmo
 - Não pode ser desinstalado enquanto estiver ativo.
 - Se alguém abrir a lista **"Apps do administrador do dispositivo"** (inclusive pela notificação "Falha na desinstalação"), o Escudo fecha a lista na hora e mostra a tela **"Proteção do Escudo"**.
-- Se alguém chegar a tocar em **Desativar** o administrador, **a tela do celular trava** na hora.
+- Se alguém tocar em **Desativar** o administrador, aparece a tela **"Proteção do Escudo"** e a janela de confirmação do Android é fechada.
 - Se alguém mudar o DNS ou ligar uma VPN, aparece um aviso que só some quando tudo volta ao normal.
 
 ---
@@ -143,7 +143,7 @@ O prazo usa a hora da internet, então mudar o relógio do celular não adianta.
 - **Trocar senha:** pede a senha atual.
 - **Seu nome.**
 - **Sobre o app:** rever as telas de boas-vindas.
-- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 4.6").
+- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 5.1").
 
 ---
 
@@ -168,7 +168,8 @@ Pra trocar, vá em **DNS privado** no Android e cole o outro endereço. O Escudo
 |---|---|
 | Desinstalar pelo ícone | O Android diz que não é possível (o Escudo é administrador). |
 | Abrir a lista de administradores (pela notificação ou pelas Configurações) | A lista **fecha na hora** e aparece a tela "Proteção do Escudo". |
-| Tocar em **Desativar** o administrador | A **tela do celular trava** na hora. |
+| Tocar em **Desativar** o administrador | Aparece a tela **"Proteção do Escudo"** e a confirmação é fechada. |
+| Tirar a permissão de sobrepor | Notificação fixa pra religar. Abrir um app bloqueado **trava a tela**, já que o Escudo não consegue cobrir. |
 | Mudar ou desligar o DNS | Aviso **"Filtro desligado"**, que só some quando o filtro volta. |
 | Ligar uma VPN | Aviso **"VPN ligada"**, que só some quando ela é desligada. |
 | Tocar em "Arrumar agora" e sair das Configurações | O aviso volta na hora. Os 45 segundos de folga só valem dentro das Configurações. |
