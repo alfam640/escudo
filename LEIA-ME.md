@@ -2,7 +2,7 @@
 
 O **Escudo** é um app Android que ajuda você a ficar longe de conteúdo +18 no celular. Ele foi feito pra ser difícil de burlar nos momentos de impulso, e tudo o que ele guarda fica só no seu celular.
 
-Versão deste guia: **4.5**
+Versão deste guia: **4.6**
 
 ---
 
@@ -58,7 +58,7 @@ Quando um app bloqueado é aberto, a tela **"App bloqueado"** cobre tudo na hora
 
 Ao abrir o Escudo pela primeira vez, o Android pergunta se o app pode enviar notificações. Toque em **Permitir**, senão a mensagem diária não chega.
 
-1. **Boas-vindas:** 5 telas explicando o app. Dá pra pular.
+1. **Boas-vindas:** 6 telas explicando o app. Dá pra pular.
 2. **Seu nome:** aparece na saudação da tela inicial. Também dá pra pular.
 3. **Criar senha:** 4 números, digitados duas vezes. O ideal é que **uma pessoa de confiança** crie e guarde essa senha.
 4. **Senha esquecida:** escolha o prazo (1 mês, 3 meses, 6 meses ou 1 ano). Veja a seção 6.
@@ -143,7 +143,7 @@ O prazo usa a hora da internet, então mudar o relógio do celular não adianta.
 - **Trocar senha:** pede a senha atual.
 - **Seu nome.**
 - **Sobre o app:** rever as telas de boas-vindas.
-- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 4.5").
+- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 4.6").
 
 ---
 
