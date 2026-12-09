@@ -2,7 +2,7 @@
 
 O **Escudo** é um app Android que ajuda você a ficar longe de conteúdo +18 no celular. Ele foi feito pra ser difícil de burlar nos momentos de impulso, e tudo o que ele guarda fica só no seu celular.
 
-Versão deste guia: **5.1**
+Versão deste guia: **5.2**
 
 ---
 
@@ -143,7 +143,7 @@ O prazo usa a hora da internet, então mudar o relógio do celular não adianta.
 - **Trocar senha:** pede a senha atual.
 - **Seu nome.**
 - **Sobre o app:** rever as telas de boas-vindas.
-- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 5.1").
+- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 5.2").
 
 ---
 
@@ -169,7 +169,8 @@ Pra trocar, vá em **DNS privado** no Android e cole o outro endereço. O Escudo
 | Desinstalar pelo ícone | O Android diz que não é possível (o Escudo é administrador). |
 | Abrir a lista de administradores (pela notificação ou pelas Configurações) | A lista **fecha na hora** e aparece a tela "Proteção do Escudo". |
 | Tocar em **Desativar** o administrador | Aparece a tela **"Proteção do Escudo"** e a confirmação é fechada. |
-| Tirar a permissão de sobrepor | Notificação fixa pra religar. Abrir um app bloqueado **trava a tela**, já que o Escudo não consegue cobrir. |
+| Abrir "Sobrepor a outros apps" ou "Acesso ao uso" | A tela fecha e aparece **"Entrar com a senha"**. Com a senha, elas ficam liberadas por 2 minutos. |
+| Tirar a permissão de sobrepor (por outro caminho) | Notificação fixa pra religar. Abrir um app bloqueado **trava a tela**, já que o Escudo não consegue cobrir. |
 | Mudar ou desligar o DNS | Aviso **"Filtro desligado"**, que só some quando o filtro volta. |
 | Ligar uma VPN | Aviso **"VPN ligada"**, que só some quando ela é desligada. |
 | Tocar em "Arrumar agora" e sair das Configurações | O aviso volta na hora. Os 45 segundos de folga só valem dentro das Configurações. |
