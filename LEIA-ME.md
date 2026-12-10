@@ -2,7 +2,7 @@
 
 O **Escudo** é um app Android que ajuda você a ficar longe de conteúdo +18 no celular. Ele foi feito pra ser difícil de burlar nos momentos de impulso, e tudo o que ele guarda fica só no seu celular.
 
-Versão deste guia: **5.9**
+Versão deste guia: **6.0**
 
 ---
 
@@ -65,7 +65,6 @@ Ao abrir o Escudo pela primeira vez, o Android pergunta se o app pode enviar not
 5. **Permissões:** ative as 3.
    - **Administrador do aparelho:** toque em Ativar.
    - **Sobrepor a outros apps:** ative o Escudo na lista.
-   - **Acessibilidade (recomendada):** na tela inicial aparece o cartão **"Ative a Acessibilidade"**. Libere com **⋮ → Permitir configurações restritas** (igual ao Acesso ao uso) e ligue o Escudo em *Acessibilidade → Apps instalados*.
    - **Acesso ao uso:** o Android trava essa permissão em apps instalados fora da Play Store. Siga o passo a passo que aparece na tela:
      1. Toque em **Tentar ativar**. Vai aparecer "Acesso negado": toque em **Fechar**.
      2. Toque em **Abrir informações do app → ⋮ (canto de cima) → Permitir configurações restritas** e confirme.
@@ -144,7 +143,7 @@ O prazo usa a hora da internet, então mudar o relógio do celular não adianta.
 - **Trocar senha:** pede a senha atual.
 - **Seu nome.**
 - **Sobre o app:** rever as telas de boas-vindas.
-- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 5.9").
+- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 6.0").
 
 ---
 
@@ -170,8 +169,7 @@ Pra trocar, vá em **DNS privado** no Android e cole o outro endereço. O Escudo
 | Desinstalar pelo ícone | O Android diz que não é possível (o Escudo é administrador). |
 | Abrir a lista de administradores (pela notificação ou pelas Configurações) | A lista **fecha na hora** e aparece a tela "Proteção do Escudo". |
 | Tocar em **Desativar** o administrador | Aparece a tela **"Proteção do Escudo"** e a confirmação é fechada. |
-| Entrar em "Aparecer sobre outros", "Acesso ao uso", "Acessibilidade" ou na página do Escudo nas Configurações (com a Acessibilidade ligada) | O Escudo sai da tela e pede a **senha** na hora. Com a senha, as Configurações ficam liberadas até você sair delas. |
-| Tirar a permissão de sobrepor (por outro caminho) | Notificação pra religar. Com a Acessibilidade ligada, o app bloqueado **é fechado na hora** e aparece a notificação "Escudo fechou o…". |
+| Tirar a permissão de sobrepor | Notificação e aviso na tela inicial pra religar. Sem ela, o Escudo não consegue cobrir os apps bloqueados. |
 | Mudar ou desligar o DNS | Aviso **"Filtro desligado"**, que só some quando o filtro volta. |
 | Ligar uma VPN | Aviso **"VPN ligada"**, que só some quando ela é desligada. |
 | Tocar em "Arrumar agora" e sair das Configurações | O aviso volta na hora. Os 45 segundos de folga só valem dentro das Configurações. |
