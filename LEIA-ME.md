@@ -2,7 +2,7 @@
 
 O **Escudo** é um app Android que ajuda você a ficar longe de conteúdo +18 no celular. Ele foi feito pra ser difícil de burlar nos momentos de impulso, e tudo o que ele guarda fica só no seu celular.
 
-Versão deste guia: **6.4**
+Versão deste guia: **6.5**
 
 ---
 
@@ -144,7 +144,7 @@ O prazo usa a hora da internet, então mudar o relógio do celular não adianta.
 - **Trocar senha:** pede a senha atual.
 - **Seu nome.**
 - **Sobre o app:** rever as telas de boas-vindas.
-- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 6.4").
+- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 6.5").
 
 ---
 
