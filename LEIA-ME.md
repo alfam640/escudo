@@ -2,7 +2,7 @@
 
 O **Escudo** é um app Android que ajuda você a ficar longe de conteúdo +18 no celular. Ele foi feito pra ser difícil de burlar nos momentos de impulso, e tudo o que ele guarda fica só no seu celular.
 
-Versão deste guia: **6.3**
+Versão deste guia: **6.4**
 
 ---
 
@@ -144,7 +144,7 @@ O prazo usa a hora da internet, então mudar o relógio do celular não adianta.
 - **Trocar senha:** pede a senha atual.
 - **Seu nome.**
 - **Sobre o app:** rever as telas de boas-vindas.
-- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 6.3").
+- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 6.4").
 
 ---
 
@@ -170,7 +170,7 @@ Pra trocar, vá em **DNS privado** no Android e cole o outro endereço. O Escudo
 | Desinstalar pelo ícone | O Android diz que não é possível (o Escudo é administrador). |
 | Abrir a lista de administradores (pela notificação ou pelas Configurações) | A lista **fecha na hora** e aparece a tela "Proteção do Escudo". |
 | Tocar em **Desativar** o administrador | Aparece a tela **"Proteção do Escudo"** e a confirmação é fechada. |
-| Desligar o Sobrepor do Escudo | A **tela trava** na hora e aparece, por cima da tela de bloqueio, **"Religue o Sobrepor do Escudo"**. Ao desbloquear, a tela de ativar abre sozinha (precisa da permissão **Notificações em tela cheia**, que o Escudo pede na tela inicial). Se sair sem religar, tem **1 minuto** antes de travar de novo. |
+| Desligar o Sobrepor do Escudo | Ao **sair da página** das Configurações, a tela trava e **acende sozinha** mostrando, por cima da tela de bloqueio, **"Religue o Sobrepor do Escudo"**. Ao desbloquear, a tela de ativar abre sozinha (precisa da permissão **Notificações em tela cheia**, que o Escudo pede na tela inicial). Se sair sem religar, tem **1 minuto** antes de travar de novo. |
 | Mudar ou desligar o DNS | Aviso **"Filtro desligado"**, que só some quando o filtro volta. |
 | Ligar uma VPN | Aviso **"VPN ligada"**, que só some quando ela é desligada. |
 | Tocar em "Arrumar agora" e sair das Configurações | O aviso volta na hora. Os 45 segundos de folga só valem dentro das Configurações. |
