@@ -2,7 +2,7 @@
 
 O **Escudo** é um app Android que ajuda você a ficar longe de conteúdo +18 no celular. Ele foi feito pra ser difícil de burlar nos momentos de impulso, e tudo o que ele guarda fica só no seu celular.
 
-Versão deste guia: **6.0**
+Versão deste guia: **6.1**
 
 ---
 
@@ -139,11 +139,12 @@ O prazo usa a hora da internet, então mudar o relógio do celular não adianta.
 
 - **O que bloquear:** liga e desliga as categorias. Desligar pede a senha.
 - **Achados na conferência:** lista dos apps que o raio-X e a conferência bloquearam sozinhos, com a opção **Liberar** (pede a senha).
+- **Hora de dormir:** crie horários (ex.: "Dormir", 22:00 às 06:00) com os dias e os apps que ficam bloqueados nesse horário, inclusive apps que o Escudo normalmente libera, como Instagram, TikTok e YouTube. No horário, o app mostra a tela "🌙 Dormir: o Instagram está bloqueado até as 06:00", com **Voltar ao início** e **Liberar com a senha** (libera até o fim do horário). Criar ou ligar um horário é na hora; desligar, mudar ou apagar um horário ligado pede a senha.
 - **Prazo se esquecer a senha:** aumentar é na hora, diminuir pede a senha.
 - **Trocar senha:** pede a senha atual.
 - **Seu nome.**
 - **Sobre o app:** rever as telas de boas-vindas.
-- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 6.0").
+- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 6.1").
 
 ---
 
@@ -169,7 +170,7 @@ Pra trocar, vá em **DNS privado** no Android e cole o outro endereço. O Escudo
 | Desinstalar pelo ícone | O Android diz que não é possível (o Escudo é administrador). |
 | Abrir a lista de administradores (pela notificação ou pelas Configurações) | A lista **fecha na hora** e aparece a tela "Proteção do Escudo". |
 | Tocar em **Desativar** o administrador | Aparece a tela **"Proteção do Escudo"** e a confirmação é fechada. |
-| Tirar a permissão de sobrepor | Notificação e aviso na tela inicial pra religar. Sem ela, o Escudo não consegue cobrir os apps bloqueados. |
+| Desligar o Sobrepor do Escudo | A **tela trava** na hora. Ao desbloquear, você tem **1 minuto** pra religar (a notificação mostra a contagem). Se não religar, trava de novo. |
 | Mudar ou desligar o DNS | Aviso **"Filtro desligado"**, que só some quando o filtro volta. |
 | Ligar uma VPN | Aviso **"VPN ligada"**, que só some quando ela é desligada. |
 | Tocar em "Arrumar agora" e sair das Configurações | O aviso volta na hora. Os 45 segundos de folga só valem dentro das Configurações. |
