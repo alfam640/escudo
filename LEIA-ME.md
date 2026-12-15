@@ -2,7 +2,7 @@
 
 O **Escudo** é um app Android que ajuda você a ficar longe de conteúdo +18 no celular. Ele foi feito pra ser difícil de burlar nos momentos de impulso, e tudo o que ele guarda fica só no seu celular.
 
-Versão deste guia: **6.6**
+Versão deste guia: **6.7**
 
 ---
 
@@ -139,12 +139,12 @@ O prazo usa a hora da internet, então mudar o relógio do celular não adianta.
 
 - **O que bloquear:** liga e desliga as categorias. Desligar pede a senha.
 - **Achados na conferência:** lista dos apps que o raio-X e a conferência bloquearam sozinhos, com a opção **Liberar** (pede a senha).
-- **Hora de dormir:** crie horários (ex.: "Dormir", 22:00 às 06:00) com os dias e os apps que ficam bloqueados nesse horário, inclusive apps que o Escudo normalmente libera, como Instagram, TikTok e YouTube. No horário, o app mostra a tela "🌙 Dormir: o Instagram está bloqueado até as 06:00", com **Voltar ao início** e **Liberar com a senha** (libera até o fim do horário). Criar ou ligar um horário é na hora; desligar, mudar ou apagar um horário ligado pede a senha.
+- **Hora de dormir:** crie horários (ex.: "Dormir", 22:00 às 06:00) com os dias e os apps que ficam bloqueados nesse horário, inclusive apps que o Escudo normalmente libera, como Instagram, TikTok e YouTube. No horário, se você abrir o app, o Escudo fecha ele (volta pra tela inicial) e sobe uma caixa de baixo, no estilo do Samsung: "🌙 Dormir — O Instagram está bloqueado até as 06:00. Descansa, amanhã tem mais.", com **Liberar com a senha** (libera até o fim do horário) e **OK**. Criar ou ligar um horário é na hora; desligar, mudar ou apagar um horário ligado pede a senha.
 - **Prazo se esquecer a senha:** aumentar é na hora, diminuir pede a senha.
 - **Trocar senha:** pede a senha atual.
 - **Seu nome.**
 - **Sobre o app:** rever as telas de boas-vindas.
-- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 6.6").
+- No fim da tela aparece a **versão** instalada (ex.: "Escudo · Versão 6.7").
 
 ---
 
