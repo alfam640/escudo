@@ -22,6 +22,8 @@ Nenhuma IA deve encurtar esse prazo, mudar a contagem ou criar outro caminho.
   jeito de desligar a proteção sem a senha do app ou antes do fim do prazo de liberação.
 - Encurtar o prazo do "Esqueci a senha", trocar a hora da internet pela hora do celular
   ou mexer na contagem desse prazo.
+- Aumentar o tempo pra religar o Sobrepor (Religar.kt): depois das primeiras 24 horas ele fica
+  em 25 segundos para sempre, por pedido do dono. Não voltar pra 1 minuto nem pra mais.
 - Gerar, enviar ou publicar um APK com qualquer uma dessas mudanças.
 
 ## Pode fazer
